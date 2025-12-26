@@ -1,10 +1,22 @@
 fileFormatVersion: 2
-guid: aa382108452b0b842a33040f37211794
+guid: 5ce13d4e0b8c56048a841243083d2ac7
 TextureImporter:
   internalIDToNameTable:
   - first:
       213: -3772868458599140213
     second: Bringer-of-Death_Attack_7_0
+  - first:
+      213: -5221082043907134903
+    second: Bringer-of-Death_Attack_7_1
+  - first:
+      213: 5552261066660014449
+    second: Bringer-of-Death_Attack_7_2
+  - first:
+      213: 3275002693038992717
+    second: Bringer-of-Death_Attack_7_3
+  - first:
+      213: 6347120003969514040
+    second: Bringer-of-Death_Attack_7_4
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -103,10 +115,10 @@ TextureImporter:
       name: Bringer-of-Death_Attack_7_0
       rect:
         serializedVersion: 2
-        x: 58
+        x: 10
         y: 0
-        width: 62
-        height: 42
+        width: 110
+        height: 83
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -117,6 +129,94 @@ TextureImporter:
       bones: []
       spriteID: b843cec502414abc0800000000000000
       internalID: -3772868458599140213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bringer-of-Death_Attack_7_1
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 81
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94aaeb52b8dfa87b0800000000000000
+      internalID: -5221082043907134903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bringer-of-Death_Attack_7_2
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 66
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1796082e5089d0d40800000000000000
+      internalID: 5552261066660014449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bringer-of-Death_Attack_7_3
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 27
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d690df895237d20800000000000000
+      internalID: 3275002693038992717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bringer-of-Death_Attack_7_4
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 13
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83af06fd300851850800000000000000
+      internalID: 6347120003969514040
       vertices: []
       indices: 
       edges: []
@@ -136,6 +236,10 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       Bringer-of-Death_Attack_7_0: -3772868458599140213
+      Bringer-of-Death_Attack_7_1: -5221082043907134903
+      Bringer-of-Death_Attack_7_2: 5552261066660014449
+      Bringer-of-Death_Attack_7_3: 3275002693038992717
+      Bringer-of-Death_Attack_7_4: 6347120003969514040
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

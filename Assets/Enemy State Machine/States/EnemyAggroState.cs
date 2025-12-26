@@ -13,6 +13,10 @@ public class EnemyAggroState : EnemyBaseState
         {
             stateMachine.SwitchStates(EnemyStates.Idle);
         }
+        if(enemy.isMelee)
+        {
+            stateMachine.SwitchStates(EnemyStates.Attack);
+        }
     }
 
     public override void EnterState()
@@ -38,7 +42,7 @@ public class EnemyAggroState : EnemyBaseState
         if (attackTimer >= enemy.attackCooldown)
         {
             attackTimer = 0f;
-            enemy.Attack();
+            enemy.Shoot();
         }
 
         CheckSwitchState();

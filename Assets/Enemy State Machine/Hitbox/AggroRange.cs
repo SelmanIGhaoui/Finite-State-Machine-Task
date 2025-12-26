@@ -14,7 +14,6 @@ public class AggroRange : MonoBehaviour
         if (collision.CompareTag("Player"))
         {
             inRange = true;
-            Debug.Log("In range!");
         }
     }
 
@@ -23,7 +22,6 @@ public class AggroRange : MonoBehaviour
         if (collision.CompareTag("Player"))
         {
             inRange = false;
-            Debug.Log("Out of range...");
         }
     }
 }

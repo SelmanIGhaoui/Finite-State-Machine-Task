@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: c38990638dc9c794dad08b59d7ef6427
+guid: 957cbdda067fc9445acb9491051e809d
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -103,10 +103,10 @@ TextureImporter:
       name: Bringer-of-Death_Attack_5_0
       rect:
         serializedVersion: 2
-        x: 36
+        x: 4
         y: 0
-        width: 84
-        height: 46
+        width: 135
+        height: 78
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

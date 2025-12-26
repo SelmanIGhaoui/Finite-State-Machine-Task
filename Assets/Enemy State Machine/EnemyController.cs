@@ -13,13 +13,13 @@ public class EnemyController : MonoBehaviour
 
     private Animator animator;
 
-    private float attackTimer;
-    private float aggroTimer; 
     [HideInInspector] public bool isAggro;
     [HideInInspector] public bool isMelee;
     private bool isDead = false;
 
     private AggroRange aggroRange;
+    private AttackRange attackRange;
+    public Collider2D attackHitbox;
 
     // STATE MACHINE AND STATES
 
@@ -33,6 +33,7 @@ public class EnemyController : MonoBehaviour
 
         states.Add(EnemyStates.Idle, new EnemyIdleState(this, stateMachine));
         states.Add(EnemyStates.Aggro, new EnemyAggroState(this, stateMachine));
+        states.Add(EnemyStates.Attack, new EnemyAttackState(this, stateMachine));
 
         stateMachine.currentState = states[EnemyStates.Idle];
     }
@@ -41,14 +42,13 @@ public class EnemyController : MonoBehaviour
     {
         animator = GetComponent<Animator>();
         aggroRange = GetComponentInChildren<AggroRange>();
-        attackTimer = 0f;
+        attackRange = GetComponentInChildren<AttackRange>();
     }
 
-    // Update is called once per frame
     void Update()
     {
         isAggro = aggroRange.inRange;
-        attackTimer += Time.deltaTime;
+        isMelee = attackRange.inRange;
 
         stateMachine.currentState.UpdateState();
     }
@@ -56,6 +56,11 @@ public class EnemyController : MonoBehaviour
     public void Attack()
     {
         StartCoroutine(AttackRoutine());
+    }
+
+    public void Shoot()
+    {
+        StartCoroutine(ShootRoutine());
     }
 
     private void GetHurt()
@@ -79,12 +84,25 @@ public class EnemyController : MonoBehaviour
             isDead = true;
             StartCoroutine(DeathRoutine());
         }
-        
     }
 
     private IEnumerator AttackRoutine()
     {
+        
         animator.SetTrigger("Attack");
+
+        yield return new WaitForSecondsRealtime(0.35f);
+
+        attackHitbox.gameObject.SetActive(true);
+
+        yield return new WaitForSecondsRealtime(0.4f);
+
+        attackHitbox.gameObject.SetActive(false);
+    }
+
+    private IEnumerator ShootRoutine()
+    {
+        animator.SetTrigger("Shoot");
         yield return new WaitForSecondsRealtime(0.2f);
         Instantiate(projectilePrefab, projectileSpawnPoint.transform.position, Quaternion.identity);
     }
@@ -92,8 +110,6 @@ public class EnemyController : MonoBehaviour
     private IEnumerator DeathRoutine()
     {
         animator.SetTrigger("Death");
-        attackTimer = 0f;
-
 
         yield return new WaitForSecondsRealtime(1f);
 
@@ -114,5 +130,6 @@ public class EnemyController : MonoBehaviour
 public enum EnemyStates
 {
     Idle,
-    Aggro
+    Aggro,
+    Attack
 }
